@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Mellott Brothers Trailers</title>
+    <meta name="description" content="Get in touch with Mellott Brothers Trailers for sales, service, or custom build inquiries. Contact us via phone, email, or our online form.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-gray-900 text-gray-300 font-poppins">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-black text-white uppercase tracking-wider logo-text">
+                <i class="fas fa-trailer mr-2 text-accent-blue"></i>Mellott Brothers
+            </a>
+            
+            <ul class="hidden md:flex items-center space-x-8">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="inventory.html" class="nav-link">Inventory</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+
+            <a href="contact.html" class="hidden md:inline-block btn btn-primary">Get a Quote</a>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white text-2xl z-50">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden absolute top-0 left-0 w-full h-screen bg-gray-900/95 backdrop-blur-sm">
+            <ul class="flex flex-col items-center justify-center h-full space-y-8">
+                <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+                <li><a href="about.html" class="mobile-nav-link">About</a></li>
+                <li><a href="inventory.html" class="mobile-nav-link">Inventory</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="contact.html" class="mt-4 btn btn-primary">Get a Quote</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact-hero" class="h-[60vh] flex items-center justify-center text-white relative">
+            <div class="absolute inset-0 bg-black/70 z-10"></div>
+            <div class="container mx-auto px-6 text-center z-20 relative">
+                <h1 class="text-5xl md:text-7xl font-black uppercase wow animate__animated animate__fadeInDown">
+                    Get In <span class="text-gradient">Touch</span>
+                </h1>
+                <p class="text-xl md:text-2xl mt-4 font-light wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    We're here to help with all your trailer needs.
+                </p>
+            </div>
+        </section>
+
+        <section id="contact-form-section" class="py-20 md:py-32 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                    
+                    <div class="wow animate__animated animate__fadeInLeft">
+                        <h2 class="text-3xl font-bold text-white">Contact Information</h2>
+                        <p class="text-gray-400 mt-4">Reach out to us directly through any of the channels below, or use the form to send us a message. We look forward to hearing from you.</p>
+
+                        <ul class="mt-8 space-y-6">
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-map-marker-alt text-2xl text-accent-blue mt-1"></i>
+                                <div>
+                                    <h3 class="font-bold text-white">Address</h3>
+                                    <p class="text-gray-400">MELLOTT BROTHERS TRAILERS, INC<br>2718 Willow Street Pike, RT 272 North<br>Willow Street, PA 17584</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <i class="fas fa-phone text-2xl text-accent-blue mt-1"></i>
+                                <div>
+                                    <h3 class="font-bold text-white">Phone</h3>
+                                    <a href="tel:7697701312" class="text-gray-400 hover:text-accent-blue">769-770-1312</a>
+                                </div>
+                            </li>
+                             <li class="flex items-start gap-4">
+                                <i class="fas fa-envelope text-2xl text-accent-blue mt-1"></i>
+                                <div>
+                                    <h3 class="font-bold text-white">Email</h3>
+                                    <a href="mailto:sales@mellott-trailers.com" class="text-gray-400 hover:text-accent-blue">sales@mellott-trailers.com</a>
+                                </div>
+                            </li>
+                             <li class="flex items-start gap-4">
+                                <i class="fas fa-clock text-2xl text-accent-blue mt-1"></i>
+                                <div>
+                                    <h3 class="font-bold text-white">Business Hours</h3>
+                                    <p class="text-gray-400">Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday & Sunday: Closed</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="wow animate__animated animate__fadeInRight bg-gray-800 p-8 rounded-lg border border-gray-700">
+                        <form action="#" method="POST">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <input type="text" name="name" placeholder="Full Name" class="form-input" required>
+                                <input type="email" name="email" placeholder="Email Address" class="form-input" required>
+                            </div>
+                            <div class="mt-6">
+                                <input type="tel" name="phone" placeholder="Phone Number (Optional)" class="form-input">
+                            </div>
+                             <div class="mt-6">
+                                <select name="subject" class="form-input" required>
+                                    <option value="" disabled selected>Select Inquiry Type...</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="Sales Quote">Sales Quote</option>
+                                    <option value="Service & Repair">Service & Repair</option>
+                                    <option value="Custom Build">Custom Build</option>
+                                </select>
+                            </div>
+                            <div class="mt-6">
+                                <textarea name="message" rows="5" placeholder="Your Message" class="form-input" required></textarea>
+                            </div>
+                            <div class="mt-6">
+                                <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black text-gray-400 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                 <div>
+                    <a href="index.html" class="text-xl font-black text-white uppercase tracking-wider logo-text">
+                        <i class="fas fa-trailer mr-2 text-accent-blue"></i>Mellott Brothers
+                    </a>
+                    <p class="mt-4">2718 Willow Street Pike, RT 272 North<br>Willow Street, PA 17584</p>
+                    <p class="mt-2">Phone: <a href="tel:7697701312" class="hover:text-accent-blue">769-770-1312</a></p>
+                    <p class="mt-2">Hours: Mon-Fri 8am-5pm</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white">Quick Links</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="index.html" class="hover:text-accent-blue">Home</a></li>
+                        <li><a href="about.html" class="hover:text-accent-blue">About</a></li>
+                        <li><a href="inventory.html" class="hover:text-accent-blue">Inventory</a></li>
+                        <li><a href="contact.html" class="hover:text-accent-blue">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    
+                   
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-sm">
+                <p>&copy; 2025 Mellott Brothers Trailers, INC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+    <script src="script/main.js"></script>
+</body>
+</html>

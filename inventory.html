@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trailer Inventory | Mellott Brothers Trailers</title>
+    <meta name="description" content="Browse our full lineup of utility, flatbed, enclosed, and custom-built trailers. Icon-based specs for easy comparison.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-gray-900 text-gray-300 font-poppins">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-black text-white uppercase tracking-wider logo-text">
+                <i class="fas fa-trailer mr-2 text-accent-blue"></i>Mellott Brothers
+            </a>
+            
+            <ul class="hidden md:flex items-center space-x-8">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="inventory.html" class="nav-link">Inventory</a></li>
+                <li><a href="index.html#services" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="contact.html" class="hidden md:inline-block btn btn-primary">Get a Quote</a>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white text-2xl z-50">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden absolute top-0 left-0 w-full h-screen bg-gray-900/95 backdrop-blur-sm">
+            <ul class="flex flex-col items-center justify-center h-full space-y-8">
+                <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+                <li><a href="about.html" class="mobile-nav-link">About</a></li>
+                <li><a href="inventory.html" class="mobile-nav-link">Inventory</a></li>
+                <li><a href="index.html#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="contact.html" class="mt-4 btn btn-primary">Get a Quote</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="inventory-hero" class="h-[60vh] flex items-center justify-center text-white relative">
+            <div class="absolute inset-0 bg-black/70 z-10"></div>
+            <div class="container mx-auto px-6 text-center z-20 relative">
+                <h1 class="text-5xl md:text-7xl font-black uppercase wow animate__animated animate__fadeInDown">
+                    Our Trailer <span class="text-gradient">Lineup</span>
+                </h1>
+                <p class="text-xl md:text-2xl mt-4 font-light wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    Engineered for every load, every road, and every job.
+                </p>
+            </div>
+        </section>
+
+        <section id="inventory-grid" class="py-20 md:py-32 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-wrap justify-center gap-4 mb-12 wow animate__animated animate__fadeIn">
+                    <button class="filter-btn active">All Trailers</button>
+                    <button class="filter-btn">Utility</button>
+                    <button class="filter-btn">Flatbed & Deckover</button>
+                    <button class="filter-btn">Enclosed Cargo</button>
+                    <button class="filter-btn">Dump Trailers</button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="spec-card wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+                        <div class="spec-card-icon"><i class="fas fa-trailer"></i></div>
+                        <h3 class="spec-card-title">Utility Trailers</h3>
+                        <p class="spec-card-desc">Versatile and reliable for landscaping, ATVs, and general hauling.</p>
+                        <hr class="border-gray-700 my-4">
+                        <ul class="spec-list">
+                            <li><i class="fas fa-ruler-horizontal"></i><span>Lengths: 10' to 20'</span></li>
+                            <li><i class="fas fa-weight-hanging"></i><span>Capacity: up to 7,000 lbs</span></li>
+                            <li><i class="fas fa-clone"></i><span>Axles: Single or Tandem</span></li>
+                            <li><i class="fas fa-shield-halved"></i><span>Material: Steel or Aluminum</span></li>
+                        </ul>
+                        <a href="mailto:sales@mellott-trailers.com?subject=Inquiry%20About%20Utility%20Trailers" class="btn btn-secondary mt-6 w-full text-center">Inquire Now</a>
+                    </div>
+
+                    <div class="spec-card wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                        <div class="spec-card-icon"><i class="fas fa-truck-plane"></i></div>
+                        <h3 class="spec-card-title">Flatbed & Deckover</h3>
+                        <p class="spec-card-desc">For heavy equipment, large loads, and commercial-grade work.</p>
+                        <hr class="border-gray-700 my-4">
+                        <ul class="spec-list">
+                            <li><i class="fas fa-ruler-horizontal"></i><span>Lengths: 20' to 40'</span></li>
+                            <li><i class="fas fa-weight-hanging"></i><span>Capacity: up to 24,000 lbs</span></li>
+                            <li><i class="fas fa-clone"></i><span>Axles: Tandem or Tridem</span></li>
+                            <li><i class="fas fa-anchor"></i><span>Features: Gooseneck option</span></li>
+                        </ul>
+                        <a href="mailto:sales@mellott-trailers.com?subject=Inquiry%20About%20Utility%20Trailers" class="btn btn-secondary mt-6 w-full text-center">Inquire Now</a>
+                    </div>
+                    
+                    <div class="spec-card wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                        <div class="spec-card-icon"><i class="fas fa-box-archive"></i></div>
+                        <h3 class="spec-card-title">Enclosed Cargo</h3>
+                        <p class="spec-card-desc">Secure and weather-proof transport for tools, goods, and vehicles.</p>
+                        <hr class="border-gray-700 my-4">
+                        <ul class="spec-list">
+                            <li><i class="fas fa-ruler-horizontal"></i><span>Lengths: 12' to 28'</span></li>
+                            <li><i class="fas fa-weight-hanging"></i><span>Capacity: up to 14,000 lbs</span></li>
+                            <li><i class="fas fa-door-closed"></i><span>Access: Ramp or Barn Doors</span></li>
+                            <li><i class="fas fa-wind"></i><span>Profile: V-Nose or Flat Front</span></li>
+                        </ul>
+                        <a href="mailto:sales@mellott-trailers.com?subject=Inquiry%20About%20Utility%20Trailers" class="btn btn-secondary mt-6 w-full text-center">Inquire Now</a>
+                    </div>
+
+                     <div class="spec-card wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+                        <div class="spec-card-icon"><i class="fas fa-dumpster"></i></div>
+                        <h3 class="spec-card-title">Dump Trailers</h3>
+                        <p class="spec-card-desc">Hydraulic-powered for easy unloading of aggregate, debris, and materials.</p>
+                        <hr class="border-gray-700 my-4">
+                        <ul class="spec-list">
+                            <li><i class="fas fa-ruler-horizontal"></i><span>Lengths: 10' to 16'</span></li>
+                            <li><i class="fas fa-weight-hanging"></i><span>Capacity: up to 16,000 lbs</span></li>
+                            <li><i class="fas fa-cogs"></i><span>Lift: Hydraulic Scissor Hoist</span></li>
+                            <li><i class="fas fa-layer-group"></i><span>Sides: High or Standard</span></li>
+                        </ul>
+                        <a href="mailto:sales@mellott-trailers.com?subject=Inquiry%20About%20Utility%20Trailers" class="btn btn-secondary mt-6 w-full text-center">Inquire Now</a>
+                    </div>
+
+                    <div class="spec-card wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                        <div class="spec-card-icon"><i class="fas fa-car-side"></i></div>
+                        <h3 class="spec-card-title">Car Haulers</h3>
+                        <p class="spec-card-desc">Specialized for safe and easy transport of vehicles, classic or modern.</p>
+                        <hr class="border-gray-700 my-4">
+                        <ul class="spec-list">
+                            <li><i class="fas fa-ruler-horizontal"></i><span>Lengths: 16' to 24'</span></li>
+                            <li><i class="fas fa-weight-hanging"></i><span>Capacity: up to 10,000 lbs</span></li>
+                            <li><i class="fas fa-angles-down"></i><span>Ramps: Slide-in or Dovetail</span></li>
+                            <li><i class="fas fa-lock"></i><span>Features: Winch Mount, D-Rings</span></li>
+                        </ul>
+                        <a href="mailto:sales@mellott-trailers.com?subject=Inquiry%20About%20Utility%20Trailers" class="btn btn-secondary mt-6 w-full text-center">Inquire Now</a>
+                    </div>
+
+                    <div class="spec-card wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                        <div class="spec-card-icon"><i class="fas fa-drafting-compass"></i></div>
+                        <h3 class="spec-card-title">Custom Builds</h3>
+                        <p class="spec-card-desc">Have a unique need? We'll design and fabricate a trailer to your exact specs.</p>
+                        <hr class="border-gray-700 my-4">
+                        <ul class="spec-list">
+                            <li><i class="fas fa-star"></i><span>Your dimensions, your capacity</span></li>
+                            <li><i class="fas fa-cog"></i><span>Specialty hitches and axles</span></li>
+                            <li><i class="fas fa-paint-roller"></i><span>Custom layouts and features</span></li>
+                            <li><i class="fas fa-question-circle"></i><span>If you can dream it, we can build it</span></li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary mt-6 w-full text-center">Request a Custom Quote</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-gray-400 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <a href="index.html" class="text-xl font-black text-white uppercase tracking-wider logo-text">
+                        <i class="fas fa-trailer mr-2 text-accent-blue"></i>Mellott Brothers
+                    </a>
+                    <p class="mt-4">2718 Willow Street Pike, RT 272 North<br>Willow Street, PA 17584</p>
+                    <p class="mt-2">Phone: <a href="tel:7697701312" class="hover:text-accent-blue">769-770-1312</a></p>
+                    <p class="mt-2">Hours: Mon-Fri 8am-5pm</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white">Quick Links</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="index.html" class="hover:text-accent-blue">Home</a></li>
+                        <li><a href="about.html" class="hover:text-accent-blue">About</a></li>
+                        <li><a href="inventory.html" class="hover:text-accent-blue">Inventory</a></li>
+                        <li><a href="index.html#services" class="hover:text-accent-blue">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    
+                   
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-sm">
+                <p>&copy; 2025 Mellott Brothers Trailers, INC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+    <script src="script/main.js"></script>
+</body>
+</html>
